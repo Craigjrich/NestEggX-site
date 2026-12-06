@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NestEggX — Family Pocket Money</title>
+<meta name="description" content="Chores, pocket money and savings goals for the whole family. Kids earn by helping out, watch their balance grow, and save towards the things they really want.">
+<style>
+  :root{
+    --pink:#e75480;
+    --pink-dark:#c73a66;
+    --pink-soft:#fdeef3;
+    --pink-mid:#f9cdd9;
+    --gold:#e9a13b;
+    --ink:#33222a;
+    --muted:#6f5a63;
+    --bg:#fff9fa;
+    --card:#ffffff;
+    --line:#f3d9e1;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.6;
+  }
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  header{
+    padding:20px 0;
+  }
+  .brand{font-size:1.6rem;font-weight:800;letter-spacing:-0.02em}
+  .brand span{color:var(--pink)}
+  .hero{
+    background:linear-gradient(160deg,var(--pink-soft) 0%,#fff 70%);
+    border:1px solid var(--line);
+    border-radius:24px;
+    padding:48px 36px;
+    display:flex;gap:36px;align-items:center;flex-wrap:wrap;
+    margin-top:8px;
+  }
+  .hero-text{flex:1 1 420px}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--pink-dark);
+    background:#fff;border:1px solid var(--pink-mid);
+    padding:4px 12px;border-radius:999px;margin-bottom:16px;
+  }
+  h1{font-size:2.3rem;line-height:1.2;letter-spacing:-0.02em;margin-bottom:16px}
+  .hero p.lede{font-size:1.12rem;color:var(--muted);margin-bottom:20px}
+  .strapline{font-size:.95rem;font-weight:600;color:var(--pink-dark)}
+  .hero-art{flex:0 1 260px;text-align:center}
+  .hero-art svg{max-width:240px;width:100%;height:auto}
+  .coming-soon{
+    display:inline-block;margin-top:18px;background:var(--ink);color:#fff;
+    font-weight:700;font-size:.95rem;padding:10px 20px;border-radius:999px;
+  }
+  section{padding:52px 0 8px}
+  h2{font-size:1.7rem;letter-spacing:-0.01em;text-align:center;margin-bottom:10px}
+  .section-intro{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 32px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:24px;
+  }
+  .card h3{font-size:1.08rem;margin-bottom:8px;color:var(--pink-dark)}
+  .card p{color:var(--muted);font-size:.98rem}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+  .step .num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:34px;height:34px;border-radius:50%;
+    background:var(--pink);color:#fff;font-weight:800;margin-bottom:12px;
+  }
+  .step h3{font-size:1.08rem;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:.98rem}
+  .guardrails{
+    margin-top:22px;background:var(--pink-soft);border:1px solid var(--pink-mid);
+    border-radius:18px;padding:26px 28px;
+  }
+  .guardrails h3{color:var(--pink-dark);margin-bottom:8px}
+  .guardrails p{color:var(--muted)}
+  .pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:stretch}
+  .price-card{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:28px 24px;display:flex;flex-direction:column;
+  }
+  .price-card.highlight{border:2px solid var(--pink);box-shadow:0 10px 30px rgba(231,84,128,.15)}
+  .price-card .tier{font-weight:800;font-size:1.05rem;text-transform:uppercase;letter-spacing:.05em}
+  .price-card .price{font-size:2.2rem;font-weight:800;margin:10px 0 2px}
+  .price-card .note{color:var(--muted);font-size:.9rem;margin-bottom:16px}
+  .price-card ul{list-style:none}
+  .price-card li{padding:6px 0 6px 26px;position:relative;color:var(--muted);font-size:.97rem}
+  .price-card li::before{content:"✓";position:absolute;left:0;color:var(--pink);font-weight:800}
+  .contact{text-align:center}
+  .contact .card{text-align:left}
+  .contact a{color:var(--pink-dark);font-weight:700;text-decoration:none}
+  .contact a:hover{text-decoration:underline}
+  .contact .addr{font-size:1.05rem;margin-bottom:4px}
+  footer{
+    margin-top:56px;border-top:1px solid var(--line);
+    padding:26px 0 40px;text-align:center;color:var(--muted);font-size:.95rem;
+  }
+  footer .foot-brand{font-weight:700;color:var(--ink)}
+  @media (max-width:640px){
+    h1{font-size:1.8rem}
+    .hero{padding:34px 22px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">NestEgg<span>X</span></div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-text">
+      <span class="eyebrow">NestEggX: Family Pocket Money</span>
+      <h1>Chores, pocket money and savings goals for the whole family.</h1>
+      <p class="lede">Kids earn by helping out, watch their balance grow, and save towards the things they really want — while parents keep one clear ledger of every penny.</p>
+      <p class="strapline">Free while we launch · Android app on Google Play, coming soon · now on the web too</p>
+      <div><span class="coming-soon">Coming soon on Google Play</span></div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A pink piggy bank with a gold coin dropping in">
+        <ellipse cx="100" cy="152" rx="72" ry="10" fill="#f9cdd9"/>
+        <circle cx="138" cy="26" r="14" fill="#e9a13b" stroke="#c97f1f" stroke-width="3"/>
+        <text x="138" y="32" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">£</text>
+        <path d="M30 95c0-26 24-45 55-48 4-8 12-13 21-12 3-5 9-8 15-7 10 1 17 9 18 18 18 6 31 20 31 38 0 6-1 11-4 16l6 12c1 3-1 6-4 6h-12c-2 0-4-1-5-3l-4-8c-13 6-29 9-47 9s-34-3-47-9l-4 8c-1 2-3 3-5 3H32c-3 0-5-3-4-6l6-12c-3-6-4-12-4-17z" fill="#f28bab"/>
+        <path d="M62 62c6-6 16-10 26-11" stroke="#e75480" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <circle cx="72" cy="92" r="5" fill="#33222a"/>
+        <ellipse cx="128" cy="100" rx="11" ry="8" fill="#e75480"/>
+        <circle cx="124" cy="100" r="2.2" fill="#c73a66"/>
+        <circle cx="132" cy="100" r="2.2" fill="#c73a66"/>
+        <path d="M34 84c-6-2-9-8-7-14 1-4 5-6 9-5" stroke="#e75480" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <rect x="78" y="44" width="34" height="6" rx="3" fill="#c73a66"/>
+      </svg>
+    </div>
+  </div>
+
+  <section>
+    <h2>Everything a pocket-money household needs</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Chores with real £ values</h3>
+        <p>Set a price on each job. When it&rsquo;s done, a parent approves it and the money lands in the child&rsquo;s balance — no IOUs on the fridge door.</p>
+      </div>
+      <div class="card">
+        <h3>One clear ledger</h3>
+        <p>Every penny in and out is recorded per child: chore earnings, pocket money, spending and withdrawals, with a running balance you can trust.</p>
+      </div>
+      <div class="card">
+        <h3>Savings goals</h3>
+        <p>Each child can save towards several named targets at once — a game, a bike, a day out — and watch the progress bar fill up.</p>
+      </div>
+      <div class="card">
+        <h3>Interest, paid by you</h3>
+        <p>Reward saving with parent-paid interest: a simple percentage or a flat amount, per day, week or month. Never compounded, always capped — and you see the projected yearly cost before you switch it on.</p>
+      </div>
+      <div class="card">
+        <h3>Photo proof</h3>
+        <p>In the phone app, children can attach a photo of the finished chore. Parents agree it, and the photo is deleted — undecided photos clear themselves after 14 days.</p>
+      </div>
+      <div class="card">
+        <h3>AI chore ideas</h3>
+        <p>Stuck for jobs? Parents can ask for five age-appropriate chore suggestions with fair £ values. Only a first name and age are ever sent, and it&rsquo;s capped at five rounds a day.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span>
+        <h3>Set the chores</h3>
+        <p>Add jobs around the house with a £ value each, for one child or for anyone who grabs them first.</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <h3>Done means approved</h3>
+        <p>Your child marks a chore done; you approve it, and the value is paid straight into their balance in the ledger.</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <h3>Save, earn, withdraw</h3>
+        <p>Money moves into savings goals, earns the interest you set, and can be withdrawn to their bank account when it&rsquo;s time to spend.</p>
+      </div>
+    </div>
+    <div class="guardrails">
+      <h3>Built for families, with guardrails</h3>
+      <p>Children get their own login and see only their own chores, goals and requests. A blocked-words list keeps chore titles family-friendly — including on parent-created chores — and withdrawing to a bank is always a manual, parent-checked step. There is no payment provider and no real money moves inside NestEggX.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Pricing</h2>
+    <p class="section-intro">NestEggX is free first. These are the planned tiers — final prices will be set from real usage once families have lived with the app for a while. No adverts, ever.</p>
+    <div class="pricing">
+      <div class="price-card">
+        <div class="tier">Free</div>
+        <div class="price">£0</div>
+        <div class="note">free while we launch</div>
+        <ul>
+          <li>Chores, ledger and balances</li>
+          <li>Savings goals for every child</li>
+          <li>The full web app</li>
+        </ul>
+      </div>
+      <div class="price-card highlight">
+        <div class="tier">Plus</div>
+        <div class="price">£1.99</div>
+        <div class="note">per family / month, planned</div>
+        <ul>
+          <li>Everything in Free</li>
+          <li>Parent-paid interest</li>
+          <li>AI chore suggestions</li>
+        </ul>
+      </div>
+      <div class="price-card">
+        <div class="tier">Family</div>
+        <div class="price">£2.99</div>
+        <div class="note">per family / month, planned</div>
+        <ul>
+          <li>Everything in Plus</li>
+          <li>Room for bigger households</li>
+          <li>Priority support by email</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Talk to us at nesteggx.com</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="addr"><a href="mailto:hello@nesteggx.com">hello@nesteggx.com</a></p>
+        <p>General questions, feedback and saying hello.</p>
+      </div>
+      <div class="card">
+        <p class="addr"><a href="mailto:support@nesteggx.com">support@nesteggx.com</a></p>
+        <p>Help with the app, your household and closed-test invites.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p class="foot-brand">NestEggX — family pocket money</p>
+    <p>hello@nesteggx.com · support@nesteggx.com</p>
+  </footer>
+
+</div>
+</body>
+</html>
